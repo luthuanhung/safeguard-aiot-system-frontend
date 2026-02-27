@@ -1,0 +1,66 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*.swp
+
+# Env files
+.env
+.env.*.local
+
+# Test coverage
+coverage/
+
+# Vite cache
+.vite/
+
+# Optional: IDEs khác
+.idea/
+*.iml
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+env/
+venv/
+ENV/
+
+# AI/Machine Learning
+# Ignore large model weights (YOLOv8 often exports these)
+*.pt
+*.onnx
+*.weights
+!yolov8n.pt # Trừ khi cậu muốn giữ bản nano siêu nhẹ để làm mẫu
